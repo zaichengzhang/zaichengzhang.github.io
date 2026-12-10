@@ -1,6 +1,6 @@
 # Content sources
 
-Bibliographic inventory established on 2026-09-16. All three previously listed preprints rechecked on 2026-11-03; one formal journal version verified and migrated. The inventory now contains 21 journal articles and 2 preprints.
+Bibliographic inventory established on 2026-09-16 and last updated on 2026-12-10. The inventory contains 22 journal articles and 1 independent preprint.
 
 ## Identity and affiliation
 
@@ -24,7 +24,7 @@ Rewritten on 2026-09-17 in concise third-person prose, following the general org
 
 ## Scope and verification
 
-The page lists 23 distinct works: 21 journal articles (including one French overview article) and 2 independent arXiv preprints. The 21 published articles are listed under Publications; the 2 preprints appear separately under Preprints, with independent numbering. This replaces the former six-paper selection. Every journal article in the public [ORCID record](https://orcid.org/0000-0001-7472-1597) is included (18 unique journal DOIs). The additional ACS Macro Letters paper, Reflets de la physique article, November 2026 Physical Review E article, and independent preprints were identified through public author records and verified with publisher-supplied Crossref metadata, the publisher PDF, or arXiv.
+The page lists 23 distinct works: 22 journal articles (including one French overview article) and 1 independent arXiv preprint. Publications and Preprints have independent numbering. This replaces the former six-paper selection. Every journal article in the public [ORCID record](https://orcid.org/0000-0001-7472-1597) is included (18 unique journal DOIs). The additional ACS Macro Letters paper, Reflets de la physique article, November 2026 Physical Review E article, and independent preprints were identified through public author records and verified with publisher-supplied Crossref metadata, the publisher PDF, or arXiv.
 
 The supplied Google Scholar profile could not be retrieved directly. This is the full deduplicated article inventory verified from the accessible sources, not a guaranteed exact mirror of Google Scholar. No citation counts or h-index are inferred.
 
@@ -122,3 +122,8 @@ Replaced the first schematic iteration after inspecting original experimental fi
 Scientific changes clarify lateral substrate drive in soft lubrication, cantilever-base excitation in contactless rheology, the liquid nature of the Brownian droplet and its finite wall gap, and solvent-dependent transient creasing versus smooth swelling. Original 640 × 380 SVGs use matched materials, perspective and labels. Detailed geometry constraints and source locations are recorded in `assets/images/IMAGE_NOTES.md`.
 
 Scope: this is a diagram and presentation refinement, not a fresh bibliography audit. The drawings are conceptual, not quantitative predictions or experimental data. All 20 journal articles, 3 preprints, author sequences, personal biography, and the owner's October 3 nanoindentation-paper clarification remain unchanged. No new publication-status claim is made.
+
+## Publication update: 2026-12-10
+
+- The [APS Version of Record](https://journals.aps.org/prl/abstract/10.1103/chpr-nmhf) identifies “Nanoscale Electroviscous Lift Force,” by Hao Zhang, Zaicheng Zhang, Thomas Guérin, and Abdelhamid Maali, as Physical Review Letters 137, 244001 (2026), published online on December 10. APS marks it **Editors’ Suggestion** and **Featured in Physics**. The formal citation replaces the arXiv:2602.12832 listing.
+- [Polymeric Solvents Control Swelling-Induced Surface Creasing](https://arxiv.org/abs/2604.20299v2) remains in Preprints. No formal journal version was verified in this check.

@@ -26,7 +26,7 @@ academic-homepage/
 
 ## 修改内容
 
-姓名、单位、邮箱和 Google Scholar 链接已填写。主页现收录已核实的 23 篇独立文章：21 篇正式文章（含一篇法文综述性文章）和 2 篇预印本。预印本单列在 Preprints，按首次公开日期倒序；正式文章列在 Publications，按最终期刊出版年份分组倒序，同年按已知出版日期排序。两部分独立倒序编号，标题链接到 DOI 或 arXiv。已合并同一工作的预印本与期刊版本。Google Scholar 暂时无法直接读取；当前文章清单的覆盖范围、来源和核对限制见 `CONTENT_SOURCES.md`。
+姓名、单位、邮箱和 Google Scholar 链接已填写。主页现收录已核实的 23 篇独立文章：22 篇正式文章（含一篇法文综述性文章）和 1 篇预印本。预印本单列在 Preprints，按首次公开日期倒序；正式文章列在 Publications，按最终期刊出版年份分组倒序，同年按已知出版日期排序。两部分独立倒序编号，标题链接到 DOI 或 arXiv。已合并同一工作的预印本与期刊版本。Google Scholar 暂时无法直接读取；当前文章清单的覆盖范围、来源和核对限制见 `CONTENT_SOURCES.md`。
 
 全部内容都在 `index.html` 中，可直接编辑，无需维护翻译或运行脚本。更新姓名或研究范围时，也请同步修改文件开头的标题和网页描述。
 
@@ -37,6 +37,8 @@ academic-homepage/
 2026-11-01 历史更新：两篇预印本已核实被 Physical Review Letters 和 Physical Review E 接收，页面在原条目中补充了接收日期及期刊官网链接。尚未核实正式 Version of Record，因此继续保留在 Preprints，按首次 arXiv 日期排序；篇数仍为 20 篇正式文章、3 篇预印本。
 
 2026-11-03 更新：粒子列切换前沿论文已于 11 月 2 日正式发表于 Physical Review E 114, 055403，现已移入 Publications，删除原独立预印本条目并重新编号。当前为 21 篇正式文章、2 篇预印本；PRL 电黏升力论文继续标为已接收的预印本。
+
+2026-12-10 更新：电黏性升力论文已正式发表于 Physical Review Letters 137, 244001，移入 Publications 并标注 Editors’ Suggestion 和 Featured in Physics。凝胶折痕论文继续列在 Preprints。当前为 22 篇正式文章、1 篇预印本。
 
 ### 首页图片
 
