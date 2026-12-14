@@ -6,7 +6,7 @@ Zaicheng Zhang’s English-only research homepage at Beihang University, built w
 
 ## 页面内容
 
-页面仅保留研究简介、Research、Preprints 和 Publications。邮箱、Google Scholar 链接及单位信息位于个人介绍下方，顶部 Contact 导航直接定位到这里。沿用暖白、墨蓝和少量陶土色，首页保留一张科研示意图，Research 的四个方向各配一张原创 SVG 概念图及代表性文章链接；手机导航直接显示，不需要展开菜单。
+页面仅保留研究简介、Research、Preprints 和 Publications。邮箱、Google Scholar 链接及单位信息位于个人介绍下方，顶部 Contact 导航直接定位到这里。沿用暖白、墨蓝和少量陶土色，首页保留一张科研示意图，Research 的四个方向各配一张原创 SVG 概念图，并列出该方向的所有相关文章链接；手机导航直接显示，不需要展开菜单。
 
 ```text
 academic-homepage/
@@ -16,7 +16,7 @@ academic-homepage/
 │   └── images/
 │       ├── favicon.svg
 │       ├── soft-interface-v4.png # 上下流线不对称、较柔和的科研概念图
-│       ├── research-*.svg     # 四个研究方向的原创矢量示意图
+│       ├── research-*.svg     # 四个研究方向的配图及保留的历史图稿
 │       └── IMAGE_NOTES.md     # 图像生成说明和完整提示词
 ├── CONTENT_SOURCES.md       # 论文与个人资料的核对来源
 ├── .nojekyll
@@ -46,7 +46,15 @@ academic-homepage/
 
 ### Research 配图
 
-四张 SVG 图分别说明软润滑、非接触流变、受限布朗运动和凝胶溶胀，已于 2026-10-15 对照代表性论文原图重绘。采用 640 × 380 画布、统一的低饱和蓝绿/铜色和立体剖面，桌面两列、手机单列，无额外交互或脚本。前两张图用局部放大明确流体间隙，并分别表示基底横向驱动和悬臂基座激励；液滴图保留流体材质与壁面间隙；凝胶图对照不同溶剂条件下的短暂折痕与平整表面。它们是原创概念示意，不是论文原图或定量数据。每个方向下方链接到相应代表性论文，预印本明确标注 Preprint。修改物理示意时请同时核对 `assets/images/IMAGE_NOTES.md` 中的当前科学约束与来源。
+原有四张 SVG 图分别说明软润滑、非接触流变、受限布朗运动和凝胶溶胀，已于 2026-10-15 对照代表性论文原图重绘。采用 640 × 380 画布、统一的低饱和蓝绿/铜色和立体剖面，桌面两列、手机单列，无额外交互或脚本。前两张图用局部放大明确流体间隙，并分别表示基底横向驱动和悬臂基座激励；液滴图保留流体材质与壁面间隙；凝胶图对照不同溶剂条件下的短暂折痕与平整表面。它们是原创概念示意，不是论文原图或定量数据。每个方向附有相关文章链接，预印本明确标注 Preprint。修改物理示意时请同时核对 `assets/images/IMAGE_NOTES.md` 中的当前科学约束与来源。
+
+### Research 方向与文章链接（2026-12-14）
+
+Soft lubrication 与 Contactless rheology 已合并为 **Elastohydrodynamic interactions**，涵盖软润滑、界面变形和非接触流变；新增 **Electric double layers**，另外保留 **Confined dynamics** 和 **Gel swelling & instabilities**。当前各方向分别链接 13、2、3、3 篇文章；2024 年 PNAS 软胶体布朗运动论文同时归入前后两个相关方向。Research 的链接只显示“期刊缩写 · 年份”，直接打开 DOI 或 arXiv；屏幕阅读器标签保留文章名以区分链接。完整题目、作者和期刊信息仍在下方完整文献列表中。
+
+电脑端每个方向使用图文介绍与紧凑论文链接并列的版式，手机端自然上下排列。双电层配图为新增原创 `research-double-layers.svg`。原非接触流变图仍保留在 assets 中，避免删除历史图稿。科学依据、分组范围和图示限制见 `CONTENT_SOURCES.md` 与 `assets/images/IMAGE_NOTES.md`。
+
+后续增补论文或预印本转正式发表时，请同时维护相应 `.research-topic` 中的 `.research-papers` 链接：从完整文献列表使用相同 DOI/arXiv 链接和年份，按时间倒序，保留所有直接相关的文章，允许同一工作跨课题列出。Research 仅列期刊缩写与年份，不展开文章题目；预印本仍标注 Preprint。同一期刊同一年有多篇时保留多个独立链接。两篇早期细胞图像分割论文及视觉纳米压痕方法论文保留在完整列表中，不按仅材料或方法相似而强行归类。
 
 ## 本地预览
 

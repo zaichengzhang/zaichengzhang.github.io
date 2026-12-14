@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" viewBox="0 0 640 380" role="img" aria-labelledby="title desc">
+  <title id="title">Electric double layers near a moving charged sphere</title>
+  <desc id="desc">A negatively charged sphere moves parallel to a negatively charged rigid wall in an electrolyte. Diffuse layers have an excess of positive counterions near both surfaces; both ion signs are present in the bulk. The thin gap remains open. The arrow denotes particle velocity, not a computed fluid velocity or force. Ion positions, layer thicknesses and geometry are qualitative and not to scale; no double-layer overlap is assumed.</desc>
+  <defs>
+    <radialGradient id="sphere" cx=".3" cy=".22" r=".8">
+      <stop stop-color="#f2e9de"/><stop offset=".45" stop-color="#d5b69b"/><stop offset=".85" stop-color="#ad7f5d"/><stop offset="1" stop-color="#805b44"/>
+    </radialGradient>
+    <radialGradient id="diffuse">
+      <stop offset=".67" stop-color="#78a6a5" stop-opacity=".29"/><stop offset="1" stop-color="#78a6a5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wallLayer" x2="0" y2="1">
+      <stop stop-color="#78a6a5" stop-opacity="0"/><stop offset="1" stop-color="#78a6a5" stop-opacity=".25"/>
+    </linearGradient>
+    <linearGradient id="solid" x2="0" y2="1"><stop stop-color="#b8c9bf"/><stop offset="1" stop-color="#d7e0d7"/></linearGradient>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M-2 10 10-2 M8 12 12 8" stroke="#9aafa7" stroke-width=".8"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1 9 5 1 9" fill="none" stroke="#355c61" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <g id="cation"><circle r="9" fill="#e6eeeb" stroke="#5b8586" stroke-width="1.3"/><path d="M-4 0 H4 M0-4 V4" stroke="#456f73" stroke-width="1.6" stroke-linecap="round"/></g>
+    <g id="anion"><circle r="9" fill="#f3e7dc" stroke="#ad8166" stroke-width="1.3"/><path d="M-4 0 H4" stroke="#976d51" stroke-width="1.6" stroke-linecap="round"/></g>
+    <g id="charge"><path d="M-5 0 H5" stroke="#4b655e" stroke-width="2.2" stroke-linecap="round"/></g>
+  </defs>
+  <style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;fill:#344f51;font-size:23px}.math{font:italic 27px Georgia,'Times New Roman',serif}.leader{fill:none;stroke:#859c95;stroke-width:1.25;stroke-linecap:round}</style>
+  <rect width="640" height="380" fill="#f0f3ee"/>
+  <circle cx="320" cy="140" r="110" fill="url(#diffuse)"/>
+  <rect x="42" y="254" width="556" height="46" fill="url(#wallLayer)"/>
+  <path d="M42 300 H598 V338 H42Z" fill="url(#solid)"/>
+  <path d="M42 308 H598 V338 H42Z" fill="url(#hatch)"/>
+  <path d="M42 300 H598" fill="none" stroke="#527570" stroke-width="1.7"/>
+  <g>
+    <use href="#charge" x="70" y="300"/><use href="#charge" x="112" y="300"/><use href="#charge" x="154" y="300"/><use href="#charge" x="196" y="300"/><use href="#charge" x="238" y="300"/><use href="#charge" x="280" y="300"/><use href="#charge" x="322" y="300"/><use href="#charge" x="364" y="300"/><use href="#charge" x="406" y="300"/><use href="#charge" x="448" y="300"/><use href="#charge" x="490" y="300"/><use href="#charge" x="532" y="300"/><use href="#charge" x="574" y="300"/>
+  </g>
+  <circle cx="320" cy="140" r="74" fill="url(#sphere)" stroke="#9c7a60" stroke-width="1.3"/>
+  <path d="M272 114 A53 53 0 0 1 331 86" fill="none" stroke="#fffdf5" stroke-width="2" opacity=".7"/>
+  <g stroke="#f7f4e9" stroke-width="2" stroke-linecap="round">
+    <path d="M257 163 H265 M277 195 H285 M316 207 H324 M355 195 H363 M376 163 H384"/>
+    <path d="M257 115 H265 M277 83 H285 M355 83 H363 M376 115 H384"/>
+  </g>
+  <g>
+    <use href="#cation" x="230" y="143"/><use href="#cation" x="244" y="192"/><use href="#cation" x="278" y="220"/><use href="#cation" x="320" y="229"/><use href="#cation" x="362" y="220"/><use href="#cation" x="396" y="192"/><use href="#cation" x="410" y="143"/>
+    <use href="#cation" x="257" y="62"/><use href="#cation" x="386" y="72"/>
+    <use href="#cation" x="78" y="283"/><use href="#cation" x="128" y="280"/><use href="#cation" x="178" y="284"/><use href="#cation" x="228" y="281"/><use href="#cation" x="278" y="285"/><use href="#cation" x="328" y="280"/><use href="#cation" x="378" y="284"/><use href="#cation" x="428" y="280"/><use href="#cation" x="478" y="284"/><use href="#cation" x="570" y="282"/>
+    <use href="#cation" x="104" y="253"/><use href="#cation" x="202" y="258"/><use href="#cation" x="349" y="257"/><use href="#cation" x="452" y="251"/>
+    <use href="#cation" x="96" y="104"/><use href="#anion" x="150" y="131"/><use href="#cation" x="167" y="201"/><use href="#anion" x="105" y="215"/>
+    <use href="#anion" x="474" y="105"/><use href="#cation" x="540" y="143"/><use href="#anion" x="491" y="214"/><use href="#cation" x="573" y="228"/>
+  </g>
+  <path d="M417 60 H510" fill="none" stroke="#355c61" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="454" y="43" class="math">V<tspan font-size="18" baseline-shift="sub">∥</tspan></text>
+  <path d="M525 214 V300 M519 214 H531 M519 300 H531" class="leader"/>
+  <text x="540" y="263" class="math">h</text>
+  <text x="44" y="47">Electrolyte</text>
+  <text x="320" y="365" text-anchor="middle">Charged wall</text>
+</svg>
