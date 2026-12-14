@@ -54,6 +54,8 @@ Soft lubrication 与 Contactless rheology 已合并为 **Elastohydrodynamic inte
 
 电脑端每个方向使用图文介绍与紧凑论文链接并列的版式，手机端自然上下排列。双电层配图为新增原创 `research-double-layers.svg`。原非接触流变图仍保留在 assets 中，避免删除历史图稿。科学依据、分组范围和图示限制见 `CONTENT_SOURCES.md` 与 `assets/images/IMAGE_NOTES.md`。
 
+Research 在桌面端保持两列，首排的论文链接对齐。Elastohydrodynamic interactions 默认展示最新两篇，其余文章按时间倒序放入同一方向的 `details.earlier-papers` 中。维护时同步核对 `summary` 的 “11 more” 数量与折叠列表实际篇数。
+
 后续增补论文或预印本转正式发表时，请同时维护相应 `.research-topic` 中的 `.research-papers` 链接：从完整文献列表使用相同 DOI/arXiv 链接和年份，按时间倒序，保留所有直接相关的文章，允许同一工作跨课题列出。Research 仅列期刊缩写与年份，不展开文章题目；预印本仍标注 Preprint。同一期刊同一年有多篇时保留多个独立链接。两篇早期细胞图像分割论文及视觉纳米压痕方法论文保留在完整列表中，不按仅材料或方法相似而强行归类。
 
 ## 本地预览
