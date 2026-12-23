@@ -1,6 +1,6 @@
 # Content sources
 
-Bibliographic inventory established on 2026-09-16. Discovery and all locally or remotely listed preprints rechecked on 2026-12-14. The inventory contains 22 journal articles and 1 independent preprint; the December 10 PRL release already published on remote main has been reconciled into the local project.
+Bibliographic inventory established on 2026-09-16. Last broad discovery check on 2026-12-21. Both preprints checked on 2026-12-23. The inventory contains 22 journal articles and 2 independent preprints.
 
 ## Identity and affiliation
 
@@ -24,9 +24,9 @@ Rewritten on 2026-09-17 in concise third-person prose, following the general org
 
 ## Scope and verification
 
-The page lists 23 distinct works: 22 journal articles (including one French overview article) and 1 independent arXiv preprint. The 22 published articles are listed under Publications; the remaining preprint appears separately under Preprints, with independent numbering. This replaces the former six-paper selection. Every journal article in the public [ORCID record](https://orcid.org/0000-0001-7472-1597) is included (20 unique journal DOIs as checked on 2026-12-14). Additional works were identified through public author records and verified with publisher-supplied Crossref metadata, the publisher PDF, or arXiv. The November 2026 Physical Review E article and December 2026 Physical Review Letters article are now also present in ORCID.
+The page lists 24 distinct works, including 22 journal articles (one French overview) and 2 arXiv preprints. Publications and Preprints have independent numbering. This replaces the former six-paper selection. Every journal article in the public [ORCID record](https://orcid.org/0000-0001-7472-1597) is included (20 unique journal DOIs as checked on 2026-12-21). Additional works were identified through public author records and verified with publisher-supplied Crossref metadata, the publisher PDF, or arXiv. The November 2026 Physical Review E article and December 2026 Physical Review Letters article are now also present in ORCID.
 
-The supplied Google Scholar profile could not be retrieved directly. This is the full deduplicated article inventory verified from the accessible sources, not a guaranteed exact mirror of Google Scholar. No citation counts or h-index are inferred.
+The supplied Google Scholar profile was accessible on 2026-12-21. Its returned list omits recent confirmed papers. The site uses multiple sources and excludes the doctoral thesis. No citation counts or h-index are inferred.
 
 Discovery was cross-checked against the [Beihang publication list](https://teacher.buaa.edu.cn/zhangzaicheng/en/lwcg/211097/list/index.htm) and the [author ResearchGate profile](https://www.researchgate.net/profile/Zaicheng-Zhang). ResearchGate is used for discovery, not as the sole authority for the citations.
 
@@ -109,6 +109,20 @@ This confirmation applies specifically to the nanoindentation paper. It does not
 - ORCID now has **20** unique journal DOIs, all included; the direct arXiv author search has the same 14 record IDs. A 100-result Crossref author query through December 14, successfully retried after a transient TLS failure, has the same 10 exact-name candidates. No new independent work or positively matched omitted owner record was found. Both official Beihang paper-list pages were checked. Same-name exclusions and the separate IEEE drift-correction candidate remain unresolved/excluded. A discovery snippet for RSI DOI 10.1063/5.0311983 did not indicate owner authorship: publisher-deposited metadata lists Buyun Chen, Xiaomeng Cui, Zhaoxin Lian, Shusheng Bi and Yuliang Wang, without Zaicheng Zhang; it was not added.
 - Coverage: Scholar and the collaborator's author page were inaccessible directly; bounded searches cannot guarantee exhaustive coverage. Original APS HTML and all arXiv records used here were retrieved and archived. The existing December 10 Pages run succeeded, and all live public-file hashes match its Git tree. Local index, README and assets now match that deployed revision; this combined source-audit note is the sole intentional local-only difference. Rebuilt ZIP matches the full local project. No new Git commit or Pages deployment was created; the recorded deployment is the already successful December 10 revision. Evidence and verification are in `work/maintenance/2026-12-14/`.
 
+## Weekly check on 2026-12-21
+
+- The [date-sorted Scholar profile](https://scholar.google.com/citations?user=L4MiniQAAAAJ&hl=en&cstart=0&pagesize=100&sortby=pubdate) returned 20 articles already included and one doctoral thesis. The [ORCID works](https://pub.orcid.org/v3.0/0000-0001-7472-1597/works) contain 20 journal DOIs, all represented. The [arXiv author search](https://arxiv.org/search/?query=Zhang%2C+Zaicheng&searchtype=author&order=-announced_date_first&size=50) returned the same 14 IDs. Both Beihang lists ([first](https://shi.buaa.edu.cn/zhangzaicheng/en/lwcg/211097/list/index.htm), [second](https://shi.buaa.edu.cn/zhangzaicheng/en/lwcg/211097/list/2.htm)) were checked.
+- The sole [preprint](https://arxiv.org/abs/2604.20299) was first submitted on 22 April 2026. [Version 2](https://arxiv.org/abs/2604.20299v2) dated 3 December has no linked journal DOI or journal reference. The [coauthor record](https://www.loma.cnrs.fr/thomas-salez/), publisher searches and [Crossref title search](https://api.crossref.org/works?query.title=Polymeric+Solvents+Control+Swelling-Induced+Surface+Creasing&rows=25) supplemented by searches for solvent chain length, gel swelling, stability and collaborators yielded no confirmed journal version. Retain in Preprints.
+- [Beihang’s December 17 report](https://ev.buaa.edu.cn/info/1177/3381.htm) covers the existing [PRL article](https://journals.aps.org/prl/abstract/10.1103/chpr-nmhf), also linked from [arXiv:2602.12832](https://arxiv.org/abs/2602.12832). It is one work. The existing entry and distinctions remain intact.
+- Searches are bounded. [IEEE drift-correction metadata](https://api.crossref.org/works/10.1109/TMECH.2026.3677007) still omits Zaicheng Zhang and the IEEE page returned a verification challenge. The separate confirmed nanoindentation paper remains included. No unsupported author matches were added.
+- The verified inventory remains 22 publications and one preprint. Local documentation and archive only. No changes to the deployed site. Evidence is in `work/maintenance/2026-12-21/`.
+
+## Preprint update on 2026-12-23
+
+The [arXiv record](https://arxiv.org/abs/2612.37401) and [v1 manuscript](https://arxiv.org/html/2612.37401v1) confirm **Measurement of elastohydrodynamic adhesion in normal lubrication** by Shijie Cao, Abdelhamid Maali and Zaicheng Zhang, first submitted on 22 December 2026. The manuscript identifies Zhang at the School of Physics, Beihang University. The [preprint DOI](https://doi.org/10.48550/arXiv.2612.37401) identifies the arXiv record. The paper is listed first in Preprints and indexed under Elastohydrodynamic interactions, where two links remain visible and twelve are expandable.
+
+Neither this record nor the [gel creasing preprint](https://arxiv.org/abs/2604.20299) has a journal reference or linked journal DOI. Targeted publisher searches and bounded Crossref searches did not confirm a journal version of either work. Both remain preprints pending publisher confirmation.
+
 ## Ordering and editorial rules
 
 - Publications and Preprints are separate lists, each sorted newest first and numbered independently. Published articles are grouped by final journal publication year. Where a final issue date exists, it determines placement; otherwise the online publication date is used. Month-only records follow dated records in the same month. Preprints use their first arXiv submission date.
@@ -124,6 +138,7 @@ This confirmation applies specifically to the nanoindentation paper. It does not
 
 | Publication date used | Title | Bibliographic record | Verification |
 | --- | --- | --- | --- |
+| 2026-12-22 | Measurement of elastohydrodynamic adhesion in normal lubrication | arXiv:2612.37401, preprint | [arXiv](https://arxiv.org/abs/2612.37401) |
 | 2026-12-11 (issue; online 2026-12-10) | Nanoscale Electroviscous Lift Force | Physical Review Letters 137, 244001 | [Publisher Version of Record](https://journals.aps.org/prl/abstract/10.1103/chpr-nmhf); [DOI](https://doi.org/10.1103/chpr-nmhf); [arXiv mapping](https://arxiv.org/abs/2602.12832) |
 | 2026-11-02 | Hydrodynamic switching fronts polarize deformable particle trains | Physical Review E 114, 055403 | [Publisher Version of Record](https://journals.aps.org/pre/abstract/10.1103/7krl-rw24); [DOI](https://doi.org/10.1103/7krl-rw24) |
 | 2026-04-22 | Polymeric Solvents Control Swelling-Induced Surface Creasing | arXiv:2604.20299; preprint | [arXiv](https://arxiv.org/abs/2604.20299) |

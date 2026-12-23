@@ -26,7 +26,7 @@ academic-homepage/
 
 ## 修改内容
 
-姓名、单位、邮箱和 Google Scholar 链接已填写。主页现收录已核实的 23 篇独立文章：22 篇正式文章（含一篇法文综述性文章）和 1 篇预印本。预印本单列在 Preprints，按首次公开日期倒序；正式文章列在 Publications，按最终期刊出版年份分组倒序，同年按已知出版日期排序。两部分独立倒序编号，标题链接到 DOI 或 arXiv。已合并同一工作的预印本与期刊版本。Google Scholar 暂时无法直接读取；当前文章清单的覆盖范围、来源和核对限制见 `CONTENT_SOURCES.md`。
+姓名、单位、邮箱和 Google Scholar 链接已填写。主页现收录已核实的 24 篇独立文章：22 篇正式文章（含一篇法文综述性文章）和 2 篇预印本。预印本单列在 Preprints，按首次公开日期倒序；正式文章列在 Publications，按最终期刊出版年份分组倒序，同年按已知出版日期排序。两部分独立倒序编号，标题链接到 DOI 或 arXiv。已合并同一工作的预印本与期刊版本。2026 年 12 月 21 日已读取 Google Scholar 公开列表，部分近期论文仍需结合期刊官网核实；当前文章清单的覆盖范围、来源和核对限制见 `CONTENT_SOURCES.md`。
 
 全部内容都在 `index.html` 中，可直接编辑，无需维护翻译或运行脚本。更新姓名或研究范围时，也请同步修改文件开头的标题和网页描述。
 
@@ -50,11 +50,11 @@ academic-homepage/
 
 ### Research 方向与文章链接（2026-12-14）
 
-Soft lubrication 与 Contactless rheology 已合并为 **Elastohydrodynamic interactions**，涵盖软润滑、界面变形和非接触流变；新增 **Electric double layers**，另外保留 **Confined dynamics** 和 **Gel swelling & instabilities**。当前各方向分别链接 13、2、3、3 篇文章；2024 年 PNAS 软胶体布朗运动论文同时归入前后两个相关方向。Research 的链接只显示“期刊缩写 · 年份”，直接打开 DOI 或 arXiv；屏幕阅读器标签保留文章名以区分链接。完整题目、作者和期刊信息仍在下方完整文献列表中。
+Soft lubrication 与 Contactless rheology 已合并为 **Elastohydrodynamic interactions**，涵盖软润滑、界面变形和非接触流变；新增 **Electric double layers**，另外保留 **Confined dynamics** 和 **Gel swelling & instabilities**。当前各方向分别链接 14、2、3、3 篇文章；2024 年 PNAS 软胶体布朗运动论文同时归入前后两个相关方向。Research 的链接只显示“期刊缩写 · 年份”，直接打开 DOI 或 arXiv；屏幕阅读器标签保留文章名以区分链接。完整题目、作者和期刊信息仍在下方完整文献列表中。
 
 电脑端每个方向使用图文介绍与紧凑论文链接并列的版式，手机端自然上下排列。双电层配图为新增原创 `research-double-layers.svg`。原非接触流变图仍保留在 assets 中，避免删除历史图稿。科学依据、分组范围和图示限制见 `CONTENT_SOURCES.md` 与 `assets/images/IMAGE_NOTES.md`。
 
-Research 在桌面端保持两列，首排的论文链接对齐。Elastohydrodynamic interactions 默认展示最新两篇，其余文章按时间倒序放入同一方向的 `details.earlier-papers` 中。维护时同步核对 `summary` 的 “11 more” 数量与折叠列表实际篇数。
+Research 在桌面端保持两列，首排的论文链接对齐。Elastohydrodynamic interactions 默认展示最新两篇，其余文章按时间倒序放入同一方向的 `details.earlier-papers` 中。维护时同步核对 `summary` 的 “12 more” 数量与折叠列表实际篇数。
 
 后续增补论文或预印本转正式发表时，请同时维护相应 `.research-topic` 中的 `.research-papers` 链接：从完整文献列表使用相同 DOI/arXiv 链接和年份，按时间倒序，保留所有直接相关的文章，允许同一工作跨课题列出。Research 仅列期刊缩写与年份，不展开文章题目；预印本仍标注 Preprint。同一期刊同一年有多篇时保留多个独立链接。两篇早期细胞图像分割论文及视觉纳米压痕方法论文保留在完整列表中，不按仅材料或方法相似而强行归类。
 
